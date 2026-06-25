@@ -8,10 +8,21 @@ export type WorkItem = {
 
 export const work: WorkItem[] = [
   {
+    company: '정인부동산 그룹',
+    period: '2026.05 — 현재',
+    role: 'CTO, PropTech AI Platform',
+    summary:
+      '검증된 PropTech·공간데이터 역량을 바탕으로 사내 기술 조직과 제품 로드맵 전반을 총괄하고 있습니다.',
+    bullets: [
+      '빌딩샵AI 고도화 — 공간 데이터 인프라 및 추정가·임대료·사업비 산정 알고리즘 운영·개선 리드, AI Agent 기능 확장',
+      '부동산 도메인 AI Agent 개발 — LLM 기반 업무 자동화 에이전트 개발 진행중',
+    ],
+  },
+  {
     company: '넥서스 아이티허브',
-    period: '2024.11 — 현재',
+    period: '2024.11 — 2026.05',
     role: 'CSO / Tech Lead',
-    summary: '부동산 도메인 AI 플랫폼을 만들고 있습니다.',
+    summary: '부동산 도메인 AI 플랫폼을 만들었습니다.',
     bullets: [
       '빌딩샵AI — PostgreSQL/PostGIS 기반 공간 데이터 인프라, 추정가·임대료·사업비 산정 로직 설계',
       '지도 기반 서비스 부하 처리를 위한 H3 격자 정규화·Redis 캐싱·PostGIS 쿼리 튜닝',
